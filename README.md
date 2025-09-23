@@ -3,7 +3,7 @@
 
 **نظام متكامل لإدارة أوامر النقل، تتبع الشحنات، حساب التكاليف، وإصدار التقارير المالية والمحاسبية المتقدمة.**
 
-![شعار النظام](assets/images/logo.png) <!-- تأكد من وجود هذا الملف في مجلد assets/images/ -->
+![شعار النظام](logo.png) <!-- تأكد من وجود هذا الملف في مجلد assets/images/ -->
 
 ![حالة المشروع](https://img.shields.io/badge/الحالة-مستقر-طرا?v=1.0&style=flat&color=green)
 ![PHP](https://img.shields.io/badge/PHP-8.0%2B-blue)
